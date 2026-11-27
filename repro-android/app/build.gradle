@@ -1,0 +1,24 @@
+apply plugin: 'com.android.application'
+
+android {
+    namespace = 'com.example.viewshotrepro'
+    compileSdk = rootProject.ext.compileSdkVersion
+
+    defaultConfig {
+        applicationId = 'com.example.viewshotrepro'
+        minSdk = rootProject.ext.minSdkVersion
+        targetSdk = rootProject.ext.targetSdkVersion
+        versionCode = 1
+        versionName = '1.0'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation project(':react-native-view-shot')
+    implementation 'com.facebook.react:react-android:0.88.1'
+}
