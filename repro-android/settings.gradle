@@ -1,0 +1,13 @@
+pluginManagement {
+    includeBuild("../node_modules/@react-native/gradle-plugin")
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+rootProject.name = 'ViewShotTextureViewRepro'
+include ':app'
+include ':react-native-view-shot'
+project(':react-native-view-shot').projectDir = file('../android')
+includeBuild('../node_modules/@react-native/gradle-plugin')
